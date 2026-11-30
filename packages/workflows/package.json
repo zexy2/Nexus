@@ -38,20 +38,20 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@temporalio/activity": "1.18.2",
-    "@temporalio/client": "1.18.2",
-    "@temporalio/worker": "1.18.2",
-    "@temporalio/workflow": "1.18.2",
+    "@temporalio/activity": "1.27.0",
+    "@temporalio/client": "1.27.0",
+    "@temporalio/worker": "1.27.0",
+    "@temporalio/workflow": "1.27.0",
     "postgres": "^3.4.9",
     "zod": "^4.6.6"
   },
   "devDependencies": {
     "@nexus/typescript-config": "workspace:*",
-    "@temporalio/testing": "1.18.2",
+    "@temporalio/testing": "1.27.0",
     "@types/node": "^22.15.7",
     "@vitest/coverage-v8": "^4.1.12",
     "tsup": "^8.5.0",
-    "tsx": "^4.21.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.8.4",
     "vitest": "^4.1.12"
   }
